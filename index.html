@@ -210,7 +210,6 @@ fm.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f
  fetch('https://api.web3forms.com/submit',{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){
   if(j.success){fm.reset();st.textContent='Thanks! Your enquiry has been sent. John will be in touch soon.'}else{throw 0}
  }).catch(function(){st.textContent='Sorry, something went wrong. Please call 250 469 1957 or email riverviewconstruction.john@gmail.com.'}).finally(function(){b.disabled=false})});
- window.location.href='mailto:riverviewconstruction.john@gmail.com?subject='+encodeURIComponent('Website enquiry from '+d.get('name'))+'&body='+encodeURIComponent(t)});
 })();
 </script>
 </body>
