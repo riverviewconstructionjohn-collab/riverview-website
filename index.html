@@ -201,7 +201,7 @@ document.querySelectorAll('.filter button').forEach(function(btn){btn.addEventLi
  document.querySelectorAll('.filter button').forEach(function(x){x.setAttribute('aria-pressed',x===btn)});
  var f=btn.dataset.f;document.querySelectorAll('.card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.type===f)})})});
 // Enquiry form: sends through Web3Forms to John's Gmail. Paste the access key below.
-var KEY='PASTE-WEB3FORMS-KEY-HERE',fm=document.getElementById('enq'),st=document.getElementById('enq-status');
+var KEY='bc404f40-ce0f-4e44-b717-8261d3fe5e23',fm=document.getElementById('enq'),st=document.getElementById('enq-status');
 fm.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(fm);
  if(d.get('botcheck'))return;
  if(KEY.indexOf('PASTE')===0){st.textContent='The form is not connected yet. Please call 250 469 1957 or email riverviewconstruction.john@gmail.com.';return}
