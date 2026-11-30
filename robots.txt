@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kelowna-homebuilder.ca/sitemap.xml
